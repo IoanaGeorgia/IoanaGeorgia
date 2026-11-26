@@ -17,11 +17,11 @@ Projects:
 
 -Where in the world (Vue) : https://ioanageorgia.github.io/flag-viewer/
 
--StellSi (React, Node.js, SQL, hosted both backend and frontend on Render free tiers, database on Neon.Tech, in progress): https://stellsi.onrender.com/
+-FULLSTACK: StellSi (React, Node.js, SQL, hosted both backend and frontend on Render free tiers, database on Neon.Tech, in progress): https://stellsi.onrender.com/
 - Backend: https://github.com/IoanaGeorgia/StellSi_Backend
 - Frontend: https://github.com/IoanaGeorgia/Star-Shop
 
--Latima (Vue, Node.js, MongoDB, hosted with Vercel, Render si MongoDB free tiers, so please refresh many times to start the services): https://latima-feforbe.vercel.app/
+-FULLSTACK: Latima (Vue, Node.js, MongoDB, hosted with Vercel, Render si MongoDB free tiers, so please refresh many times to start the services): https://latima-feforbe.vercel.app/
 - Backend: https://github.com/IoanaGeorgia/LatimaBE
 - Frontend: https://github.com/IoanaGeorgia/LatimaFEforBE
 
