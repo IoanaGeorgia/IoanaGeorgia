@@ -9,12 +9,6 @@
 
 Projects:
 
--First Light (React): https://ioanageorgia.github.io/first-light-local-newspaper/
-
--Vampire shop(React, in progress): https://ioanageorgia.github.io/vampire_shop/
-
--Where in the world (Vue) : https://ioanageorgia.github.io/flag-viewer/
-
 FULLSTACK:
 
 -Cartea micii vrajitoare (NextJ, MongoDB): https://mica-vrajitoare.onrender.com/
@@ -30,6 +24,15 @@ FULLSTACK:
 -CasaFashion (React, Node.js, in progress): https://redux-shop-anst.onrender.com/
 - Admin (credentials in README): https://redux-shop-admin.onrender.com/
 - Backend: https://github.com/IoanaGeorgia/Redux-Shop_Backend
+
+FRONTEND-ONLY:
+
+-First Light (React): https://ioanageorgia.github.io/first-light-local-newspaper/
+
+-Vampire shop(React, in progress): https://ioanageorgia.github.io/vampire_shop/
+
+-Where in the world (Vue) : https://ioanageorgia.github.io/flag-viewer/
+
 
 
 
