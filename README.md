@@ -27,7 +27,7 @@ FULLSTACK:
 - Backend: https://github.com/IoanaGeorgia/LatimaBE
 - Frontend: https://github.com/IoanaGeorgia/LatimaFEforBE
 
--CasaFashion (React, Node.js, in progress, not hosted): https://redux-shop-anst.onrender.com/
+-CasaFashion (React, Node.js, in progress): https://redux-shop-anst.onrender.com/
 - Admin (credentials in README): https://redux-shop-admin.onrender.com/
 - Backend: https://github.com/IoanaGeorgia/Redux-Shop_Backend
 
